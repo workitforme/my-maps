@@ -509,7 +509,6 @@ function init() {
 
 // г. Сасово
   myMap.geoObjects.add(getGeoObject('sasovo', [
-    [
       [
         41.8712686,
         54.3465997
@@ -15707,7 +15706,6 @@ function init() {
         41.8712686,
         54.3465997
       ]
-    ]
   ]));
 
   // Шацкий район 
