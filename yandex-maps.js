@@ -88,9 +88,9 @@ var AREAS_INFO = {
     vacanciesCount: 2,
   },
   sasovskiy: {
-    supportMeasuresCount: 5,
+    supportMeasuresCount: 7,
     nameRus: 'Сасовский район',
-    vacanciesCount: 18,
+    vacanciesCount: 9,
   },
   skopinskiy: {
     supportMeasuresCount: 6,
