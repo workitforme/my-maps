@@ -137,6 +137,11 @@ var AREAS_INFO = {
     nameRus: 'г. Касимов',
     vacanciesCount: 7,
   },
+  sasovo: {  
+  supportMeasuresCount: 3,  
+  nameRus: 'г. Сасово',  
+  vacanciesCount: 12,  
+},
   skopin: {
     supportMeasuresCount: 2,
     nameRus: 'Муниципальное образование – городской округ город Скопин',
