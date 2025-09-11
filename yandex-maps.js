@@ -3,149 +3,149 @@ ymaps.ready(init);
 // Данные о регионах
 var AREAS_INFO = {
   alNevskiy: {
-    supportMeasuresCount: 7,
+    supportMeasuresCount: 1,
     nameRus: 'Александро-Невский район',
-    vacanciesCount: 2,
+    vacanciesCount: 0,
   },
   ermishinskiy: {
-    supportMeasuresCount: 8,
+    supportMeasuresCount: 4,
     nameRus: 'Ермишинский район',
     vacanciesCount: 0,
   },
   zakharovskiy: {
-    supportMeasuresCount: 4,
+    supportMeasuresCount: 3,
     nameRus: 'Захаровский район',
-    vacanciesCount: 18,
+    vacanciesCount: 0,
   },
   kadomskiy: {
     supportMeasuresCount: 1,
     nameRus: 'Кадомский район',
-    vacanciesCount: 3,
+    vacanciesCount: 0,
   },
   kasimovskiy: {
-    supportMeasuresCount: 9,
+    supportMeasuresCount: 7,
     nameRus: 'Касимовский район',
-    vacanciesCount: 24,
+    vacanciesCount: 0,
   },
   klepikovskiy: {
     supportMeasuresCount: 3,
     nameRus: 'Клепиковский район',
-    vacanciesCount: 6,
+    vacanciesCount: 0,
   },
   korablinskiy: {
-    supportMeasuresCount: 5,
+    supportMeasuresCount: 1,
     nameRus: 'Кораблинский район',
-    vacanciesCount: 1,
+    vacanciesCount: 0,
   },
   miloslavskiy: {
-    supportMeasuresCount: 6,
+    supportMeasuresCount: 4,
     nameRus: 'Милославский район',
-    vacanciesCount: 6,
+    vacanciesCount: 0,
   },
   mikhaylovskiy: {
-    supportMeasuresCount: 5,
+    supportMeasuresCount: 2,
     nameRus: 'Михайловский район',
-    vacanciesCount: 5,
+    vacanciesCount: 0,
   },
   pitelinskiy: {
-    supportMeasuresCount: 5,
+    supportMeasuresCount: 2,
     nameRus: 'Пителинский район',
-    vacanciesCount: 10,
+    vacanciesCount: 0,
   },
   pronskiy: {
-    supportMeasuresCount: 6,
+    supportMeasuresCount: 2,
     nameRus: 'Пронский район',
-    vacanciesCount: 19,
+    vacanciesCount: 0,
   },
   putyatinskiy: {
-    supportMeasuresCount: 4,
+    supportMeasuresCount: 5,
     nameRus: 'Путятинский район',
-    vacanciesCount: 5,
+    vacanciesCount: 0,
   },
   rybnovskiy: {
-    supportMeasuresCount: 8,
+    supportMeasuresCount: 3,
     nameRus: 'Рыбновский район',
-    vacanciesCount: 14,
+    vacanciesCount: 0,
   },
   ryazhskiy: {
-    supportMeasuresCount: 3,
+    supportMeasuresCount: 2,
     nameRus: 'Ряжский район',
-    vacanciesCount: 6,
+    vacanciesCount: 0,
   },
   ryazanskiy: {
-    supportMeasuresCount: 3,
+    supportMeasuresCount: 1,
     nameRus: 'Рязанский район',
-    vacanciesCount: 42,
+    vacanciesCount: 0,
   },
   sapozhkovskiy: {
-    supportMeasuresCount: 6,
+    supportMeasuresCount: 1,
     nameRus: 'Сапожковский район',
     vacanciesCount: 0,
   },
   saraevskiy: {
-    supportMeasuresCount: 7,
+    supportMeasuresCount: 5,
     nameRus: 'Сараевский район',
-    vacanciesCount: 2,
+    vacanciesCount: 0,
   },
   sasovskiy: {
-    supportMeasuresCount: 5,
+    supportMeasuresCount: 3,
     nameRus: 'Сасовский район',
-    vacanciesCount: 18,
+    vacanciesCount: 0,
   },
   skopinskiy: {
-    supportMeasuresCount: 6,
+    supportMeasuresCount: 3,
     nameRus: 'Скопинский район',
-    vacanciesCount: 26,
+    vacanciesCount: 0,
   },
   spasskiy: {
-    supportMeasuresCount: 8,
+    supportMeasuresCount: 2,
     nameRus: 'Спасский район',
-    vacanciesCount: 6,
+    vacanciesCount: 0,
   },
   starozhilovskiy: {
-    supportMeasuresCount: 5,
+    supportMeasuresCount: 4,
     nameRus: 'Старожиловский район',
-    vacanciesCount: 2,
+    vacanciesCount: 0,
   },
   ukholovskiy: {
-    supportMeasuresCount: 3,
+    supportMeasuresCount: 4,
     nameRus: 'Ухоловский район',
-    vacanciesCount: 9,
+    vacanciesCount: 0,
   },
   chuchkovskiy: {
-    supportMeasuresCount: 7,
+    supportMeasuresCount: 2,
     nameRus: 'Чучковский район',
-    vacanciesCount: 1,
+    vacanciesCount: 0,
   },
   shatskiy: {
-    supportMeasuresCount: 5,
+    supportMeasuresCount: 3,
     nameRus: 'Шацкий район',
-    vacanciesCount: 4,
+    vacanciesCount: 0,
   },
   shilovskiy: {
-    supportMeasuresCount: 8,
+    supportMeasuresCount: 4,
     nameRus: 'Шиловский район',
-    vacanciesCount: 21,
+    vacanciesCount: 0,
   },
   ryazan: {
     supportMeasuresCount: 4,
     nameRus: 'г. Рязань',
-    vacanciesCount: 27,
+    vacanciesCount: 0,
   },
   kasimov: {
-    supportMeasuresCount: 4,
+    supportMeasuresCount: 1,
     nameRus: 'г. Касимов',
-    vacanciesCount: 7,
+    vacanciesCount: 0,
   },
-  sasovo: {  
-  supportMeasuresCount: 3,  
-  nameRus: 'г. Сасово',  
-  vacanciesCount: 12,  
-},
+  sasovo: {
+    supportMeasuresCount: 3,
+    nameRus: 'г. Сасово',
+    vacanciesCount: 0,
+  },
   skopin: {
-    supportMeasuresCount: 2,
-    nameRus: 'Муниципальное образование – городской округ город Скопин',
-    vacanciesCount: 10,
+    supportMeasuresCount: 4,
+    nameRus: 'г. Скопин',
+    vacanciesCount: 0,
   }
 };
 
@@ -209,7 +209,7 @@ function init() {
   }, {
     searchControlProvider: 'yandex#search',
     minZoom: 7,
-    maxZoom: 12,
+    maxZoom: 10,
   });
 
   // г. Скопин
@@ -503,11 +503,10 @@ function init() {
         39.5357289,
         53.8278016
       ]
-      
     ]
   ]));
 
-// г. Сасово
+  // г. Сасово
   myMap.geoObjects.add(getGeoObject('sasovo', [
     [
       [
